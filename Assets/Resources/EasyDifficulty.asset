@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aa4df774cb6917418d4fb3892fb57a7, type: 3}
+  m_Name: EasyDifficulty
+  m_EditorClassIdentifier: 
+  difficultyName: "\u7B80\u5355"
+  targetBallRadius: 0.75
+  targetLifetime: 3
+  maxTargets: 1
+  spawnInterval: 0.5
+  spawnMinX: -6
+  spawnMaxX: 6
+  spawnMinY: 1
+  spawnMaxY: 4
+  spawnDistance: 12
+  baseScore: 100
+  comboMultiplierStep: 0.3
+  maxComboMultiplier: 3
+  targetColor: {r: 0, g: 1, b: 0, a: 1}
+  targetHighlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  targetsMove: 0
+  targetMoveSpeed: 0.5
+  targetMoveRange: 1
